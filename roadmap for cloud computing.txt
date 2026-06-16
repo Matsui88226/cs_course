@@ -1,0 +1,229 @@
+Here’s a practical **roadmap to become a Cloud Computing Engineer**.
+
+## 6-Month Roadmap
+
+### Month 1: Core IT basics
+Learn:
+- **Linux basics**: file system, permissions, processes, package management
+- **Networking basics**: IP, DNS, HTTP/HTTPS, subnets, routing
+- **Basic scripting**: Python or Bash
+- **Git/GitHub**
+
+Goal:
+- Be comfortable using terminal commands
+- Write simple scripts
+- Understand how systems communicate
+
+Projects:
+- Create Linux users, permissions, cron jobs
+- Write a Bash/Python script to automate a task
+- Push code to GitHub
+
+---
+
+### Month 2: Cloud fundamentals
+Learn:
+- What cloud computing is
+- **IaaS, PaaS, SaaS**
+- Regions, availability zones
+- Virtual machines, storage, databases
+- Cloud security basics
+- Shared responsibility model
+
+Pick **one platform** to start:
+- **AWS** if you want broad market demand
+- **Azure** if you like Microsoft enterprise environments
+- **GCP** if you are interested in data and ML
+
+Goal:
+- Understand core cloud services and concepts
+
+Projects:
+- Launch a virtual machine
+- Set up cloud storage
+- Configure a basic firewall/security group
+
+---
+
+### Month 3: Associate-level cloud skills
+Focus on your chosen platform.
+
+For example in **AWS**:
+- EC2
+- S3
+- IAM
+- VPC
+- RDS
+- CloudWatch
+- Load balancers
+
+For **Azure**:
+- Virtual Machines
+- Blob Storage
+- Virtual Network
+- Azure AD
+- Monitor
+- SQL Database
+
+For **GCP**:
+- Compute Engine
+- Cloud Storage
+- VPC
+- IAM
+- Cloud SQL
+- Operations Suite
+
+Goal:
+- Be able to deploy and manage basic cloud infrastructure
+
+Projects:
+- Host a static website
+- Deploy a 2-tier app
+- Set up monitoring and alerts
+
+---
+
+### Month 4: DevOps and containers
+Learn:
+- **Docker**
+- Container basics
+- **Kubernetes basics**
+- CI/CD basics
+- GitHub Actions or Jenkins
+
+Goal:
+- Understand modern cloud deployment workflows
+
+Projects:
+- Containerize a simple app
+- Build a CI/CD pipeline
+- Deploy a containerized app
+
+---
+
+### Month 5: Infrastructure as Code and automation
+Learn:
+- **Terraform**
+- IaC principles
+- Reusable modules
+- Environment management
+- Basic cloud automation
+
+Goal:
+- Provision cloud resources automatically
+
+Projects:
+- Create a Terraform project to deploy:
+  - VM
+  - Network
+  - Storage
+- Use variables and outputs
+- Store code in GitHub
+
+---
+
+### Month 6: Security, advanced topics, and job preparation
+Learn:
+- IAM best practices
+- Secrets management
+- Logging and monitoring
+- Backup/disaster recovery
+- Cost optimization
+- Basic cloud troubleshooting
+
+Job prep:
+- Build resume
+- Polish GitHub projects
+- Practice interview questions
+- Prepare for certification exam
+
+Projects:
+- Secure an application deployment
+- Create a monitoring dashboard
+- Build a final end-to-end cloud project
+
+---
+
+## Daily Study Plan
+A simple daily structure:
+- **1 hour** theory
+- **1 hour** hands-on lab
+- **30 minutes** notes/review
+- **30 minutes** project work
+
+If you can only do 1–2 hours a day, that is still enough if you stay consistent.
+
+---
+
+## Best skills to master
+By the end, aim to know:
+
+### Technical
+- Linux
+- Networking
+- One cloud platform
+- IAM
+- Storage and compute
+- Docker
+- Kubernetes basics
+- Terraform
+- CI/CD
+- Monitoring
+
+### Soft skills
+- Troubleshooting
+- Documentation
+- Communication
+- Problem solving
+
+---
+
+## Recommended certification path
+You do **not** need all certifications, but a common path is:
+
+### AWS
+- Cloud Practitioner
+- Solutions Architect Associate
+
+### Azure
+- AZ-900
+- AZ-104
+
+### GCP
+- Associate Cloud Engineer
+
+---
+
+## Portfolio projects to build
+Strong beginner projects:
+1. **Static website hosting**
+2. **Cloud VM with web server**
+3. **Secure VPC / virtual network setup**
+4. **Dockerized app deployment**
+5. **Terraform infrastructure deployment**
+6. **CI/CD pipeline project**
+7. **Monitoring and alerting setup**
+
+---
+
+## Job roles you can target after this roadmap
+- Junior Cloud Engineer
+- Cloud Support Engineer
+- DevOps Intern
+- Infrastructure Engineer
+- System Administrator with cloud skills
+
+---
+
+## Important advice
+- Do not only watch videos — **build things**
+- Focus on **one cloud platform first**
+- Learn **Linux + networking + cloud + automation**
+- Keep all projects on **GitHub**
+- Practice explaining your projects clearly
+
+If you want, I can make this into a:
+- **3-month fast-track roadmap**
+- **beginner roadmap with free resources**
+- **AWS-only roadmap**
+- **Azure-only roadmap**

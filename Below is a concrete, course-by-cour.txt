@@ -1,0 +1,115 @@
+Below is a concrete, course-by-course roadmap you can follow (almost entirely online) to grow from “curious beginner” to “industry-ready AI specialist.”  All courses are either free or inexpensive (< US $100 each), widely recognized by employers, and can be taken part-time.  Feel free to substitute equivalents, but try to keep the progression and the project milestones.
+
+──────────────────────────────────
+0. Prerequisites (4-8 weeks)
+──────────────────────────────────
+1. Python & Software Basics  
+   • “Python for Everybody” – Univ. of Michigan (Coursera)  
+   • OPTIONAL: “CS50x – Introduction to Computer Science” – Harvard (edX)
+
+2. Math Refresher (you can take these in parallel with Python)  
+   • “Essence of Linear Algebra” – 3Blue1Brown (YouTube)  
+   • “Introduction to Calculus” – U. Sydney (Coursera)  
+   • “Prob. & Stats for Data Science” – IBM (Coursera) or Khan Academy playlist  
+
+Milestone #1: Write a clean, unit-tested Python script that loads a CSV, visualizes it, and computes basic stats.
+
+──────────────────────────────────
+1. Core Machine Learning (8-10 weeks)
+──────────────────────────────────
+3. “Machine Learning (Classic)” – Andrew Ng (Coursera)  
+   – Covers regression, classification, SVMs, clustering, validation, bias/variance
+
+4. “Data Science Micro-Projects” – Kaggle Learn (free)  
+   – Hands-on notebooks for Pandas, feature engineering, model evaluation
+
+Milestone #2: End-to-end ML project on Kaggle (tabular dataset) with public code, README, and report.
+
+──────────────────────────────────
+2. Deep Learning Foundations (10-12 weeks)
+──────────────────────────────────
+5. “Deep Learning Specialization” – DeepLearning.ai (Coursera)  
+   – Neural-net basics, CNNs, sequence models, optimization tricks
+
+6. “Practical Deep Learning” – fast.ai (fast.ai platform)  
+   – Fast prototyping, transfer learning, computer-vision & NLP projects
+
+Milestone #3: Train and deploy a small image-classifier API on Heroku or AWS Lambda.
+
+──────────────────────────────────
+3. Specialization Track (choose one, 8-12 weeks)
+──────────────────────────────────
+A. Natural Language Processing  
+   • “CS224n: NLP with Deep Learning” – Stanford (YouTube + notes)  
+   • “Hugging Face Transformers Course” – huggingface.co
+
+B. Computer Vision  
+   • “CS231n: Convolutional Neural Networks for Vision” – Stanford (YouTube + notes)  
+   • “Deep Learning for Computer Vision” – Coursera (National Research Univ. HSE)
+
+C. Reinforcement Learning / Robotics  
+   • “Deep Reinforcement Learning” – UC Berkeley CS285 (YouTube + notes)  
+   • “Reinforcement Learning Specialization” – U. Alberta (Coursera)
+
+Milestone #4: Capstone in your track (e.g., fine-tune an LLM for summarization, build an object-detection app, or train an RL agent in OpenAI Gym).  Publish code and a blog post.
+
+──────────────────────────────────
+4. MLOps & Production (6-8 weeks)
+──────────────────────────────────
+7. “Machine Learning Engineering for Production (MLOps)” – DeepLearning.ai (Coursera)  
+8. “Google Cloud ML Engineer Learning Path” – Google Cloud Skills Boost (free w/ trial)  
+   – Covers containers, CI/CD, monitoring, data/feature pipelines
+
+Milestone #5: Full pipeline—data ingestion → training → Dockerized model → CI test → kubernetes/Cloud Run deployment with automated monitoring.
+
+──────────────────────────────────
+5. Responsible & Ethical AI (2-4 weeks, parallel with any stage)
+──────────────────────────────────
+9. “AI For Everyone” – Andrew Ng (Coursera)  
+10. “Responsible AI” – Microsoft (Learn platform) or “Fairness in AI” – deeplearning.ai short course
+
+Milestone #6: Audit one of your previous models for bias or explainability and document the findings.
+
+──────────────────────────────────
+6. Advanced / Continuous Learning
+──────────────────────────────────
+• “Generative AI with Diffusion Models” – DeepLearning.ai  
+• “Graph Representation Learning” – Stanford CS224w  
+• “Large Language Models” – CMU 11-777 or “LLM Bootcamp” – Cohere  
+• Subscribe to arXiv Sanity, Papers With Code; replicate one new paper per quarter.
+
+──────────────────────────────────
+Time Budget & Sequence
+──────────────────────────────────
+Months 1-3   Prereqs + Core ML  
+Months 4-6   Deep Learning Foundations  
+Months 7-9   Specialization Track  
+Months 10-12  MLOps + Capstone Deployment  
+Ongoing       Ethics, reading papers, open-source contributions
+
+──────────────────────────────────
+University / Degree Alternatives
+──────────────────────────────────
+If you prefer accredited programs:
+• Georgia Tech OMSCS – AI or ML track (≈ US $7 k total, part-time M.S.)  
+• Stanford Online Graduate Certificate in Artificial Intelligence  
+• CMU M.S. in AI Engineering (on-campus, selective)  
+
+These can be blended with the MOOCs above; many students take the free Stanford lectures first to prepare.
+
+──────────────────────────────────
+Essential Extras
+──────────────────────────────────
+Books  
+• “Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow” – Aurélien Géron  
+• “Deep Learning” – Goodfellow, Bengio, Courville  
+• “Machine Learning Engineering” – Andriy Burkov
+
+Communities  
+• Kaggle, Papers With Code, r/MachineLearning, ML Discord servers
+
+Portfolio Tips  
+• Every milestone should live in a public, well-documented GitHub repo.  
+• Write short blog posts or LinkedIn articles; they outperform certificates on résumés.
+
+Follow this sequence, keep building tangible projects, and you will graduate from “learning AI” to “doing AI”—the point at which employers, clients, or research labs start calling you an expert.

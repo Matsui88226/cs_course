@@ -1,0 +1,234 @@
+Here’s a **roadmap to become an AR/VR expert**.
+
+# AR/VR Expert Roadmap
+
+## Phase 1: Basics of programming and 3D
+**Duration:** 1–2 months
+
+Learn:
+- C# if using Unity
+- C++ if using Unreal
+- JavaScript if interested in WebXR
+- Basic 3D math:
+  - vectors
+  - transforms
+  - rotation
+  - quaternions
+- Object-oriented programming
+- Basic graphics concepts
+
+Goal:
+- Write simple scripts
+- Understand how 3D objects move and interact
+
+---
+
+## Phase 2: Learn a game engine
+**Duration:** 1–2 months
+
+Choose one engine:
+
+### Unity path
+Learn:
+- Unity interface
+- GameObjects and Components
+- Scenes and prefabs
+- Physics and collisions
+- UI systems
+- Animation basics
+
+### Unreal path
+Learn:
+- Unreal interface
+- Blueprints
+- Actors and Components
+- Materials
+- Physics
+- UI widgets
+
+Goal:
+- Build a simple 3D environment
+- Create interactions like picking up objects or opening doors
+
+---
+
+## Phase 3: Start VR development
+**Duration:** 1 month
+
+Learn:
+- XR setup
+- VR camera rig
+- Controllers and input mapping
+- Teleportation and locomotion
+- Grabbing and throwing objects
+- VR comfort principles
+- Performance optimization
+
+Tools:
+- Unity XR Interaction Toolkit
+- OpenXR
+- Unreal VR templates
+
+Goal:
+- Build a small VR demo such as a training room or mini game
+
+---
+
+## Phase 4: Start AR development
+**Duration:** 1 month
+
+Learn:
+- AR Foundation
+- ARCore and ARKit basics
+- Plane detection
+- Image tracking
+- Face tracking
+- Light estimation
+- Anchors and spatial placement
+
+Goal:
+- Build an AR app that places 3D objects in the real world
+
+---
+
+## Phase 5: Learn 3D asset creation
+**Duration:** 1 month
+
+Learn:
+- Blender basics
+- Modeling simple objects
+- UV mapping
+- Texturing
+- Lighting
+- Animation
+- Exporting optimized assets for Unity/Unreal
+
+Goal:
+- Create your own simple assets for AR/VR projects
+
+---
+
+## Phase 6: Learn UX design for AR/VR
+**Duration:** 2–3 weeks
+
+Learn:
+- Immersive interaction design
+- User comfort
+- Motion sickness prevention
+- Spatial UI
+- Hand interaction principles
+- Accessibility in XR
+
+Goal:
+- Design experiences that feel natural and comfortable
+
+---
+
+## Phase 7: Build portfolio projects
+**Duration:** 2 months
+
+Create at least 4 projects:
+
+### Beginner projects
+- VR object interaction demo
+- AR object placement app
+
+### Intermediate projects
+- VR training simulation
+- AR educational app
+
+### Advanced project
+- Multiplayer VR space
+- Mixed reality app with hand tracking
+
+Goal:
+- Have real projects to show employers or clients
+
+---
+
+## Phase 8: Advanced specialization
+**Duration:** ongoing
+
+Choose deeper topics:
+- OpenXR
+- Multiplayer networking
+- Shader programming
+- Computer vision
+- SLAM
+- Hand tracking
+- Eye tracking
+- Haptics
+- AI integration in AR/VR
+- Optimization for standalone headsets
+
+Goal:
+- Become specialized and industry-ready
+
+---
+
+# Suggested 6-Month Plan
+
+## Month 1
+- Learn C#
+- Learn Unity basics
+- Learn 3D math basics
+
+## Month 2
+- Build simple 3D Unity projects
+- Learn physics, UI, animations
+
+## Month 3
+- Learn VR development
+- Build a VR interaction demo
+
+## Month 4
+- Learn AR development
+- Build an AR placement app
+
+## Month 5
+- Learn Blender basics
+- Improve project visuals and optimization
+
+## Month 6
+- Build 2–3 polished portfolio projects
+- Learn advanced XR design patterns
+- Publish projects on GitHub or portfolio site
+
+---
+
+# Best tools to learn
+- **Unity**
+- **Unreal Engine**
+- **Blender**
+- **AR Foundation**
+- **XR Interaction Toolkit**
+- **OpenXR**
+- **Git/GitHub**
+
+---
+
+# Skills you should have by the end
+You should be able to:
+- Build AR apps
+- Build VR apps
+- Create immersive interactions
+- Optimize experiences for devices
+- Design comfortable user experiences
+- Publish a portfolio
+
+---
+
+# Career outcomes
+This roadmap can help you become:
+- AR Developer
+- VR Developer
+- XR Engineer
+- Unity Developer
+- Immersive Experience Designer
+- Metaverse Developer
+- Simulation Developer
+
+If you want, I can also make this into:
+- a **daily study plan**
+- a **3-month fast-track roadmap**
+- a **beginner to job-ready roadmap with free resources only**

@@ -1,0 +1,150 @@
+Here’s a practical **IoT roadmap** from beginner to job-ready.
+
+## Phase 1: Basics
+Learn:
+- **Programming:** C, C++, Python
+- **Electronics:** voltage, current, resistors, sensors, actuators
+- **Networking:** IP, TCP/UDP, HTTP, MQTT
+- **Linux basics**
+- **Git/GitHub**
+
+Goal:
+- Write simple programs
+- Understand how devices connect and communicate
+
+## Phase 2: Embedded systems
+Learn:
+- Microcontrollers: **Arduino, ESP32, STM32**
+- GPIO, ADC, PWM
+- Protocols: **UART, I2C, SPI**
+- Reading sensor data
+- Controlling motors, relays, LEDs
+
+Projects:
+- LED control
+- Temperature sensor monitor
+- Motion detector alarm
+
+## Phase 3: IoT communication
+Learn:
+- **MQTT**
+- HTTP/REST APIs
+- WebSockets basics
+- Wi-Fi, BLE, Zigbee, LoRaWAN basics
+
+Projects:
+- ESP32 sending sensor data to a dashboard
+- Mobile-controlled home automation
+
+## Phase 4: Edge and gateway devices
+Learn:
+- **Raspberry Pi**
+- Linux-based device management
+- Local databases
+- Node-RED
+- Edge processing
+
+Projects:
+- Raspberry Pi IoT gateway
+- Camera-based smart monitoring
+
+## Phase 5: Cloud IoT
+Choose one:
+- **AWS IoT**
+- **Azure IoT**
+
+Learn:
+- Device connection to cloud
+- Data storage
+- Rules engine
+- Dashboards
+- Alerts
+- OTA updates
+
+Projects:
+- Cloud-connected weather station
+- Smart energy monitoring dashboard
+
+## Phase 6: Security
+Learn:
+- Authentication
+- TLS/SSL
+- Encryption
+- Secure firmware updates
+- Device identity and certificates
+
+Goal:
+- Build secure connected devices
+
+## Phase 7: Advanced topics
+Learn:
+- **RTOS / FreeRTOS**
+- Edge AI / TinyML
+- Industrial IoT basics
+- Low-power design
+- PCB design basics
+- Docker for edge devices
+
+## Phase 8: Portfolio
+Build at least 4–6 projects:
+- Smart home system
+- Smart irrigation
+- GPS tracker
+- Air quality monitor
+- Energy meter
+- Industrial machine monitor
+
+## Tools to learn
+- Arduino IDE
+- PlatformIO
+- VS Code
+- GitHub
+- Mosquitto MQTT
+- Node-RED
+- Raspberry Pi OS
+- AWS/Azure dashboards
+
+## 6-month roadmap
+
+### Month 1
+- C/Python basics
+- Electronics basics
+- Arduino beginner projects
+
+### Month 2
+- ESP32
+- Sensors
+- UART/I2C/SPI
+- MQTT basics
+
+### Month 3
+- Wi-Fi projects
+- REST APIs
+- Dashboard project
+
+### Month 4
+- Raspberry Pi
+- Node-RED
+- Local server and gateway concepts
+
+### Month 5
+- AWS IoT or Azure IoT
+- Cloud integration project
+
+### Month 6
+- Security basics
+- Final portfolio projects
+- Resume/GitHub preparation
+
+## Outcome
+By the end, you should be able to:
+- Build IoT devices
+- Send data to cloud
+- Create dashboards
+- Secure devices
+- Deploy real-world projects
+
+If you want, I can turn this into:
+1. a **daily study plan**
+2. a **beginner-to-advanced resource list**
+3. a **job-oriented IoT roadmap for placements**
